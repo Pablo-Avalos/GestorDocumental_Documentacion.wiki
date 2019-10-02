@@ -5,6 +5,4 @@
 
 ## ¿Qué es Gestor Documental?
 
-***
-
 Es una herramienta que tiene como objetivo principal digitalizar documentos para que sean compartidos en una empresa.
