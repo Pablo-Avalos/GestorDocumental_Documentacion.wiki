@@ -9,3 +9,6 @@ _En la solapa de digitalizar, se selecciona un proceso, subproceso, cliente y op
 
 ### **Admistrar**
 _En la solapa de administración, se gestionan las bajas, altas y modificaciones de los clientes, tipos de documento, procesos y subprocesos._
+
+## Diagrama de casos de uso
+![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/DiagramaCasoUso.jpg)
