@@ -19,3 +19,4 @@ _En la solapa de administración, se gestionan las bajas, altas y modificaciones
 
 ## Diagrama de modelo
 
+![DiagramaDeModelo](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/modelo.jpeg)
