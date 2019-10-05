@@ -12,3 +12,10 @@ _En la solapa de administración, se gestionan las bajas, altas y modificaciones
 
 ## Diagrama de casos de uso
 ![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/DiagramaCasoUso.jpg)
+
+## Caso de uso principal
+
+![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/casoprincipaldiagrama.jpeg)
+
+## Diagrama de modelo
+
