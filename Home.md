@@ -10,4 +10,3 @@ Una herramienta para digitalizar documentos y compartirlos en una empresa.
    El principal objetivo es digitalizar documentos de clientes para consultarlos desde una aplicación web y de esta manera, evitar el uso de documentos físicos minimizando así el riego de perdidas de documentación y el impacto ambiental negativo que genera el uso del papel en las grandes empresas.
 
 ## **Visión General del proyecto:** [ir](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/wiki/Visi%C3%B3n-general-del-proyecto)
-
