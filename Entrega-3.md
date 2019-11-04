@@ -22,3 +22,8 @@ _Se avanzó en la creación de la pantalla de alta de subprocesos._
 ## Adminsitración de documentos:
 
 _Se avanzó en las pantallas de creación de documentos_
+
+## Caso de uso nuevo 
+
+## Diagrama de casos de uso
+![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/NuenoProceso3.jpg)
