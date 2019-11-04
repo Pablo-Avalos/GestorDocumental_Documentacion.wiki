@@ -26,4 +26,4 @@ _Se avanzó en las pantallas de creación de documentos_
 ## Caso de uso nuevo 
 
 ## Diagrama de casos de uso
-![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/NuenoProceso3.jpg)
+![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/graficoNuenoProceso3.jpeg)
