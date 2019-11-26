@@ -22,14 +22,17 @@
 
 ## Casos de uso nuevos
 
+***
+
 ### Caso de uso Alta de Tipo Documental
+
 * Paso 1 - El usuario ingresa a la aplicación.
 * Paso 2 – El usuario presiona el botón administrar.
 * Paso 3 – El sistema muestra una lista desplegable con diferentes opciones de creación. 
-* Paso 4 - El usuario elige la opción “+ Documento”.
+* Paso 4 - El usuario elige la opción “**+ Documento**”.
 * Paso 5 – El sistema le muestra una ventana para crear un nuevo tipo de documento. 
 * Paso 6 - El usuario debe ingresar una descripción que no supere los 37 caracteres.
-* Paso 7 – El sistema le mostrara un pequeño mensaje verde indicando que la descripción es correcta y habilita el botón enviar.
+* Paso 7 – El sistema le mostrara un mensaje verde indicando que la descripción es correcta y habilita el botón enviar.
 * Paso 8 – El usuario presiona el botón enviar. 
 * Paso 9 – El sistema muestra un mensaje indicando que el alta se realizó correctamente.
 * Paso 10 -  El usuario presionado el botón “aceptar”.
@@ -43,15 +46,17 @@
 * Paso 9.2 – El usuario presiona el botón aceptar.
 * Paso 9.3 – El sistema deja la ventana disponible para volver a enviar.
 
+***
 
 ### Caso de uso Alta de Proceso
+
 * Paso 1 - El usuario ingresa a la aplicación.
 * Paso 2 – El usuario presiona el botón administrar.
 * Paso 3 – El sistema muestra una lista desplegable con diferentes opciones de creación. 
-* Paso 4 - El usuario elige la opción “+ Proceso”.
+* Paso 4 - El usuario elige la opción “**+ Proceso**”.
 * Paso 5 – El sistema le muestra una ventana para crear un nuevo proceso. 
 * Paso 6 - El usuario debe ingresar una descripción que no supere los 37 caracteres.
-* Paso 7 – El sistema le mostrara un pequeño mensaje verde indicando que la descripción es correcta y habilita el botón enviar.
+* Paso 7 – El sistema le mostrara un mensaje verde indicando que la descripción es correcta y habilita el botón enviar.
 * Paso 8 – El usuario presiona el botón enviar. 
 * Paso 9 – El sistema muestra un mensaje indicando que el alta se realizó correctamente.
 * Paso 10 -  El usuario presionado el botón “aceptar”.
@@ -65,11 +70,14 @@
 * Paso 9.2 – El usuario presiona el botón aceptar.
 * Paso 9.3 – El sistema deja la ventana disponible para volver a enviar.
 
+***
+
 ### Caso de uso Alta de Cliente
+
 * Paso 1 - El usuario ingresa a la aplicación.
 * Paso 2 – El usuario presiona el botón administrar.
 * Paso 3 – El sistema muestra una lista desplegable con diferentes opciones de creación. 
-* Paso 4 - El usuario elige la opción “+ Cliente”.
+* Paso 4 - El usuario elige la opción “**+ Cliente**”.
 * Paso 5 – El sistema le muestra una ventana para crear un nuevo cliente.
 * Paso 6 - El usuario debe ingresar un número de cliente (cuit o cuil).
 * Paso 7 – El sistema evalúa que la secuencia sea válida según la fórmula de cuit o cuil y muestra un mensaje en verde que indica que el cliente es válido.
@@ -92,11 +100,14 @@
 * Paso 9.2 – El usuario presiona el botón aceptar.
 * Paso 9.3 – El sistema deja la ventana disponible para volver a enviar.
 
+***
+
 ### Caso de uso Alta de Subproceso
+
 * Paso 1 - El usuario ingresa a la aplicación.
 * Paso 2 – El usuario presiona el botón administrar.
 * Paso 3 – El sistema muestra una lista desplegable con diferentes opciones de creación. 
-* Paso 4 - El usuario elige la opción “+ Subproceso”.
+* Paso 4 - El usuario elige la opción “**+ Subproceso**”.
 * Paso 5 - El usuario ingresar un proceso existente.
 * Paso 6 – El sistema le muestra un mensaje en verde indicando que el proceso es valido
 * Paso 7 - El usuario debe ingresar una descripción del subproceso que no supere los 37 caracteres.
