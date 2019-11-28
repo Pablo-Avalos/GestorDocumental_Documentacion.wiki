@@ -13,4 +13,4 @@ _El usuario ingresa a la aplicación, selecciona la solapa **digital** e ingresa
 El usuario ingresa a la aplicación y selecciona la solapa de **digitalizar** y presiona en el botón "seleccionar archivo", elige el pdf que desea digitalizar y presiona el botón "abrir". Una vez que el cliente visualiza el pdf en la aplicación selecciona un proceso, subproceso, tipo documental y una operación, posteriormente debe elegir un cliente ingresado manualmente el cuit o cuil y debe validar que el mismo exista, si este existe debe presionar el botón enviar y el documento queda digitalizado.  
 
 ## Diagrama de casos de uso
-![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/DiagramaCasoUso.jpg).
+![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/CasosDeUso/digitalizadoydigitalizar.jpg).
