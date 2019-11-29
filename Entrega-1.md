@@ -64,9 +64,28 @@ Paso 7.1 - El sistema muestra un mensaje que el cuil ingresado no es valido y no
 ### Búsqueda por cliente (flujo alternativo)
 Paso 7.1 - El sistema muestra un mensaje que el cuit ingresado no es valido y no habilita el boton buscar
 
-## Digitalizar documento
+***
 
-El usuario ingresa a la aplicación y selecciona la solapa de **digitalizar** y presiona en el botón "seleccionar archivo", elige el pdf que desea digitalizar y presiona el botón "abrir". Una vez que el cliente visualiza el pdf en la aplicación selecciona un proceso, subproceso, tipo documental y una operación, posteriormente debe elegir un cliente ingresado manualmente el cuit o cuil y debe validar que el mismo exista, si este existe debe presionar el botón enviar y el documento queda digitalizado.  
+## Digitalización de documento
+
+* Paso 1 - El usuario ingresa a la aplicación 
+* Paso 2 - El usuario selecciona la solapa de digitalizar
+* Paso 3 - El sistema muestra la pantalla con el botón "seleccionar archivo"
+* Paso 3 - El usuario presiona en el botón "seleccionar archivo"
+* Paso 4 - El usuario elige el pdf que va a digitalizar
+* Paso 5 - El usuario presiona el botón "abrir"
+* Paso 6 - El sistema muestra el pdf en la ventana de digitalización
+* Paso 7 - El usuario selecciona un proceso, subproceso,tipo documental, operación, cliente
+* Paso 8 - El sistema valida que el cliente exista y habilita el botón enviar
+* Paso 9 - El usuario presiona el botón enviar
+* Paso 10 - El sistema envía el documento y muestra un mensaje indicando que se guardo correctamente
+* Paso 11 - El usuario presiona aceptar
+* Paso 12 - El sistema deja la venta disponible para digitalizar un nuevo documento.
+
+### Digitalización de documento (flujo alternativo)
+Paso 8.1 - El sistema muestra un mensaje indicando que el cliente no existe y no habilita el botón enviar 
+
+***
 
 ## Diagrama de casos de uso
 ![DiagramaCasoDeUso](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/CasosDeUso/digitalizadoydigitalizar.jpg).
