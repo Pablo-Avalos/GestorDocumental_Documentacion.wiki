@@ -4,4 +4,4 @@
 
 ## Diagrama de modelo
 
-![DiagramaDeModelo](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/modelo.jpeg)
+![DiagramaDeModelo](https://github.com/Pablo-Avalos/GestorDocumental_Documentacion/blob/master/diagramaDeModelo.jpg)
