@@ -26,9 +26,43 @@
 
 ***
 
-## Búsqueda de documento por cliente
+## Búsqueda por cuil de cliente
 
-_El usuario ingresa a la aplicación, selecciona la solapa **digital** e ingresa el cuit o cuil del cliente. Una vez ingresado este filtro, el usuario presiona el botón buscar y a continuación aparece una lista de documentos que cumplen con los criterios de la búsqueda. El usuario presiona en la lista sobre el documento que desea y el mismo se abre en una ventana emergente dentro de la aplicación para que pueda visualizarse el documento._
+* Paso 1 - El usuario ingresa a la aplicación
+* Paso 2 - El usuario selecciona la solapa digitalizado
+* Paso 3 - El usuario seleciona busqueda por cliente 
+* Paso 4 - El sistema da las opciones de busqueda por cuit o cuil
+* Paso 5 - El usuario elige buscar por cuil
+* Paso 6 - El usuario ingresa el cuil del cliente
+* Paso 7 - El sistema valida el cuil y habilita el boton buscar
+* Paso 8 - El usuario presiona el botón buscar
+* Paso 9 - El sistema muestra una lista de documentos
+* Paso 10 - El usuario presiona en la lista sobre el documento que quiere visualizar 
+* Paso 12 - El sistema muestra el documento en una venta emergente (tambien dara la posibilidad de descargar, navegar, rotar y ajustar el pdf)
+* Paso 13 - El usuario visualiza el documento y luego cierra la ventana.
+
+### Búsqueda por cliente (flujo alternativo)
+Paso 7.1 - El sistema muestra un mensaje que el cuil ingresado no es valido y no habilita el boton buscar
+
+***
+
+## Búsqueda por cuit de cliente
+
+* Paso 1 - El usuario ingresa a la aplicación
+* Paso 2 - El usuario selecciona la solapa digitalizado
+* Paso 3 - El usuario seleciona busqueda por cliente 
+* Paso 4 - El sistema da las opciones de busqueda por cuit o cuil
+* Paso 5 - El usuario elige buscar por cuit
+* Paso 6 - El usuario ingresa el cuit del cliente
+* Paso 7 - El sistema valida el cuit y habilita el boton buscar
+* Paso 8 - El usuario presiona el botón buscar
+* Paso 9 - El sistema muestra una lista de documentos
+* Paso 10 - El usuario presiona en la lista sobre el documento que quiere visualizar 
+* Paso 12 - El sistema muestra el documento en una venta emergente (tambien dara la posibilidad de descargar, navegar, rotar y ajustar el pdf)
+* Paso 13 - El usuario visualiza el documento y luego cierra la ventana.
+
+### Búsqueda por cliente (flujo alternativo)
+Paso 7.1 - El sistema muestra un mensaje que el cuit ingresado no es valido y no habilita el boton buscar
 
 ## Digitalizar documento
 
